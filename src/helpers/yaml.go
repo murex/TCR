@@ -97,6 +97,9 @@ func SaveToYAMLFile(filesystem afero.Fs, in any, filename string) {
 
 // CreateSubDir creates a sub-directory in the configuration directory
 func CreateSubDir(filesystem afero.Fs, dirPath string, description string) {
+	if dirPath == "" {
+		return
+	}
 	info, err := filesystem.Stat(dirPath)
 	if os.IsNotExist(err) {
 		Trace("Creating ", description, ": ", dirPath)

@@ -96,9 +96,9 @@ func Test_find_all_matching_files(t *testing.T) {
 	appFS = afero.NewMemMapFs()
 	baseDir := filepath.Join("base-dir")
 	srcDir := filepath.Join(baseDir, "src")
-	_ = appFS.MkdirAll(srcDir, os.ModeDir)
+	_ = appFS.MkdirAll(srcDir, os.ModeDir|0o755)
 	testDir := filepath.Join(baseDir, "test")
-	_ = appFS.MkdirAll(testDir, os.ModeDir)
+	_ = appFS.MkdirAll(testDir, os.ModeDir|0o755)
 	matching := filepath.Join(srcDir, "file.ext")
 	_ = afero.WriteFile(appFS, matching, []byte("some contents"), 0644)
 	nonMatchingName := filepath.Join(srcDir, "file.other-ext")
@@ -117,7 +117,7 @@ func Test_find_all_matching_files(t *testing.T) {
 func Test_find_all_matching_files_with_wrong_base_dir(t *testing.T) {
 	appFS = afero.NewMemMapFs()
 	baseDir := filepath.Join("base-dir")
-	_ = appFS.MkdirAll(baseDir, os.ModeDir)
+	_ = appFS.MkdirAll(baseDir, os.ModeDir|0o755)
 
 	filter := AFileTreeFilter(WithDirectory("src"), WithPattern(".*\\.ext"))
 	_, err := filter.findAllMatchingFiles("wrong-dir")

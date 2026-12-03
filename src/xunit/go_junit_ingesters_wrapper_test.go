@@ -83,7 +83,7 @@ func Test_ingest_wrapper(t *testing.T) {
 
 func Test_ingest_file_wrapper(t *testing.T) {
 	appFs = afero.NewMemMapFs()
-	_ = appFs.Mkdir("build", os.ModeDir)
+	_ = appFs.Mkdir("build", os.ModeDir|0o755)
 	_ = afero.WriteFile(appFs, "build/sample.xml", xunitSample, 0644)
 	suites, err := ingestFile("build/sample.xml")
 	if assert.NoError(t, err) {
@@ -99,7 +99,7 @@ func Test_ingest_file_wrapper_on_error(t *testing.T) {
 
 func Test_ingest_files_wrapper(t *testing.T) {
 	appFs = afero.NewMemMapFs()
-	_ = appFs.Mkdir("build", os.ModeDir)
+	_ = appFs.Mkdir("build", os.ModeDir|0o755)
 	_ = afero.WriteFile(appFs, "build/sample1.xml", xunitSample, 0644)
 	_ = afero.WriteFile(appFs, "build/sample2.xml", xunitSample, 0644)
 	suites, err := ingestFiles([]string{"build/sample1.xml", "build/sample2.xml"})
@@ -110,7 +110,7 @@ func Test_ingest_files_wrapper(t *testing.T) {
 
 func Test_ingest_files_wrapper_on_error(t *testing.T) {
 	appFs = afero.NewMemMapFs()
-	_ = appFs.Mkdir("build", os.ModeDir)
+	_ = appFs.Mkdir("build", os.ModeDir|0o755)
 	_ = afero.WriteFile(appFs, "build/sample.xml", xunitSample, 0644)
 	suites, err := ingestFiles([]string{"build/sample.xml", "missing-file.xml"})
 	assert.Error(t, err)
@@ -119,7 +119,7 @@ func Test_ingest_files_wrapper_on_error(t *testing.T) {
 
 func Test_ingest_dir_wrapper(t *testing.T) {
 	appFs = afero.NewMemMapFs()
-	_ = appFs.Mkdir("build", os.ModeDir)
+	_ = appFs.Mkdir("build", os.ModeDir|0o755)
 	_ = afero.WriteFile(appFs, "build/sample1.xml", xunitSample, 0644)
 	_ = afero.WriteFile(appFs, "build/sample2.xml", xunitSample, 0644)
 	_ = afero.WriteFile(appFs, "build/sample3.xml", xunitSample, 0644)

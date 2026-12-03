@@ -123,7 +123,7 @@ func Test_parsing_invalid_data(t *testing.T) {
 
 func Test_parse_dir(t *testing.T) {
 	appFs = afero.NewMemMapFs()
-	_ = appFs.Mkdir("build", os.ModeDir)
+	_ = appFs.Mkdir("build", os.ModeDir|0o755)
 	_ = afero.WriteFile(appFs, "build/sample1.xml", xunitSample, 0644)
 	_ = afero.WriteFile(appFs, "build/sample2.xml", xunitSample, 0644)
 	_ = afero.WriteFile(appFs, "build/sample3.xml", xunitSample, 0644)
@@ -136,7 +136,7 @@ func Test_parse_dir(t *testing.T) {
 
 func Test_parse_dir_with_error(t *testing.T) {
 	appFs = afero.NewMemMapFs()
-	_ = appFs.Mkdir("build", os.ModeDir)
+	_ = appFs.Mkdir("build", os.ModeDir|0o755)
 	_ = afero.WriteFile(appFs, "build/sample1.xml", xunitSample, 0644)
 	_ = afero.WriteFile(appFs, "build/sample2.xml",
 		[]byte(`<?xml version="1.0" encoding="UTF-8"?><testsuites`), 0644)

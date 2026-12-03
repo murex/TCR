@@ -72,7 +72,7 @@ func Test_existing_dirs_in(t *testing.T) {
 	for _, test := range tests {
 		t.Run(test.desc, func(t *testing.T) {
 			appFS = afero.NewMemMapFs()
-			_ = appFS.MkdirAll(existing, os.ModeDir)
+			_ = appFS.MkdirAll(existing, os.ModeDir|0o755)
 			_ = afero.WriteFile(appFS, existingFile, []byte("some contents"), 0644)
 
 			result, err := ExistingDirsIn(test.input)
