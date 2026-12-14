@@ -1122,10 +1122,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@tsconfig/node22@npm:^22.0.7":
-  version: 22.0.7
-  resolution: "@tsconfig/node22@npm:22.0.7"
-  checksum: 10c0/344b7e8918ea6e47381e4861c3adaea1fcb9542fefd084034b5b95006cc95c8a326a31678496425978607274f855fff9e0489466dec7140cf1928e354702fc1f
+"@tsconfig/node22@npm:^22.0.8":
+  version: 22.0.8
+  resolution: "@tsconfig/node22@npm:22.0.8"
+  checksum: 10c0/108a8d5d5a9035bdabfd8df660e0fa512c0164d7ebdce39dbfb3388f84195021886245b7913dd1148b4ac5cd7157e17aa0cd5b952ae0d8c3cc6d3affa6c647b5
   languageName: node
   linkType: hard
 
@@ -2192,7 +2192,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "hello-world@workspace:."
   dependencies:
-    "@tsconfig/node22": "npm:^22.0.7"
+    "@tsconfig/node22": "npm:^22.0.8"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^26.6.12"
     cross-env: "npm:^10.1.0"

@@ -5,7 +5,7 @@
   "author": "Murex",
   "license": "MIT",
   "devDependencies": {
-    "@tsconfig/node22": "^22.0.7",
+    "@tsconfig/node22": "^22.0.8",
     "@types/jest": "^30.0.0",
     "@types/node": "^26.6.12",
     "cross-env": "^10.1.0",
