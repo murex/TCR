@@ -2,5 +2,6 @@
   "extends": "@tsconfig/node22/tsconfig.json",
   "compilerOptions": {
     "isolatedModules": true,
+    "types": ["jest", "node"],
   },
 }

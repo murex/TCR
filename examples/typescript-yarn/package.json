@@ -5,19 +5,21 @@
   "author": "Murex",
   "license": "MIT",
   "devDependencies": {
+    "@babel/core": "^8.1.9",
+    "@babel/preset-env": "^8.1.5",
+    "@babel/preset-typescript": "^8.1.8",
     "@tsconfig/node22": "^22.0.8",
     "@types/jest": "^30.0.0",
     "@types/node": "^26.6.12",
     "cross-env": "^10.1.0",
     "jest": "^30.5.2",
     "jest-junit": "^17.0.0",
-    "jest-util": "^30.5.1",
-    "ts-jest": "^29.4.15",
-    "typescript": "^6.0.3",
+    "typescript": "^7.1.2",
     "yarn-upgrade-all": "^0.8.1"
   },
   "scripts": {
     "test": "cross-env NODE_OPTIONS='--no-experimental-webstorage' jest --watchAll",
+    "typecheck": "tsc --noEmit",
     "jest": "cross-env NODE_OPTIONS='--no-experimental-webstorage' jest"
   },
   "jest-junit": {
