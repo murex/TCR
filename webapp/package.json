@@ -27,7 +27,7 @@
     "@angular/compiler": "^22.3.3",
     "@angular/core": "^22.3.3",
     "@angular/forms": "^22.3.3",
-    "@angular/platform-browser": "^22.3.3",
+    "@angular/platform-browser": "^22.3.4",
     "@angular/router": "^22.3.3",
     "@fortawesome/angular-fontawesome": "^5.1.0",
     "@fortawesome/fontawesome-svg-core": "^7.3.1",
