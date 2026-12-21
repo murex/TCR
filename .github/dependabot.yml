@@ -30,6 +30,10 @@ updates:
     directory: "/webapp"
     schedule:
       interval: "daily"
+    ignore:
+      # Angular and typescript-eslint do not support TypeScript 7 yet
+      - dependency-name: "typescript"
+        update-types: ["version-update:semver-major"]
 
   # Maintain dependencies for C# examples
 
