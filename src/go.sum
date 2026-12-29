@@ -164,8 +164,8 @@ github.com/gin-contrib/sse v1.2.1 h1:VAN6YEQlc6DbKmGYzSHZ72JWk5fp4gZaDwie4+bXx7s
 github.com/gin-contrib/sse v1.2.1/go.mod h1:9ivB3pROCxcwnwHvAoYaHLwNQMGmzCjgriA04TuNIAc=
 github.com/gin-contrib/static v1.1.11 h1:CJ8HORYHtOL3cr4FUinR13OtIAOSL6mEQckrB0hfhVQ=
 github.com/gin-contrib/static v1.1.11/go.mod h1:6LripCCP+Wtv0tyH3HXJZmmwYN48XcVNdXZ3xITFyAA=
-github.com/gin-gonic/gin v1.12.0 h1:b3YAbrZtnf8N//yjKeU2+MQsh2mY5htkZidOM7O0wG8=
-github.com/gin-gonic/gin v1.12.0/go.mod h1:VxccKfsSllpKshkBWgVgRniFFAzFb9csfngsqANjnLc=
+github.com/gin-gonic/gin v1.13.0 h1:a8uvyImj3VM1vHlkAuJB8f4/pr9CnhLzMrtb2+k3pM8=
+github.com/gin-gonic/gin v1.13.0/go.mod h1:DijFdufvGXd3nufnURJANBPLspsNSKf0Rsvc0ATWeRQ=
 github.com/gliderlabs/ssh v0.3.8 h1:a4YXD1V7xMF9g5nTkdfnja3Sxy1PVDCj1Zg4Wb8vY6c=
 github.com/gliderlabs/ssh v0.3.8/go.mod h1:xYoytBv1sV0aL3CavoDuJIQNURXkkfPA/wxQ1pL1fAU=
 github.com/go-git/gcfg v1.5.1-0.20230307220236-3a3c6141e376 h1:+zs/tPmkDkHx3U66DAb0lQFJrpS6731Oaa12ikc+DiI=
