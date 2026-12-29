@@ -45,8 +45,8 @@ cloud.google.com/go/storage v1.5.0/go.mod h1:tpKbwo567HUNpVclU5sGELwQWBDZ8gh0Zeo
 cloud.google.com/go/storage v1.6.0/go.mod h1:N7U0C8pVQ/+NIKOBQyamJIeKQKkZ+mxpohlUTyfDhBk=
 cloud.google.com/go/storage v1.8.0/go.mod h1:Wv1Oy7z6Yz3DshWRJFhqM/UCfaWIRTdp0RXyy7KQOVs=
 cloud.google.com/go/storage v1.10.0/go.mod h1:FLPqc6j+Ki4BU591ie1oL6qBQGu2Bl/tZ9ullr3+Kg0=
-dario.cat/mergo v1.0.2 h1:85+piFYR1tMbRrLcDwR18y4UKJ3aH1Tbzi24VRW1TK8=
-dario.cat/mergo v1.0.2/go.mod h1:E/hbnu0NxMFBjpMIE34DRGLWqDy0g5FuKDhCb31ngxA=
+dario.cat/mergo v1.1.0 h1:mBdsyOP8USu56ZQLnsrDprd7Wgl/hXD1W8CTfe5amu8=
+dario.cat/mergo v1.1.0/go.mod h1:07ziSAelSLIMjQtGL68WCitLbCK9edbRHkr83n+RBM8=
 dmitri.shuralyov.com/gpu/mtl v0.0.0-20190408044501-666a987793e9/go.mod h1:H6x//7gZCb22OMCxBHrMx7a5I7Hp++hsVxbQ4BYO7hU=
 git.sr.ht/~jackmordaunt/go-toast v1.1.2 h1:/yrfI55LRt1M7H1vkaw+NaH1+L1CDxrqDltwm5euVuE=
 git.sr.ht/~jackmordaunt/go-toast v1.1.2/go.mod h1:jA4OqHKTQ4AFBdwrSnwnskUIIS3HYzlJSgdzCKqfavo=
@@ -79,8 +79,8 @@ github.com/beorn7/perks v1.0.1/go.mod h1:G2ZrVWU2WbWT9wwq4/hrbKbnv/1ERSJQ0ibhJ6r
 github.com/bgentry/speakeasy v0.1.0/go.mod h1:+zsyZBPWlz7T6j88CTgSN5bM796AkVf0kBD4zp0CCIs=
 github.com/bitfield/gotestdox v0.2.3 h1:H8Wy07kYacr3YSF5aJON/m9ASE+PGKOSufXkTjqQGb8=
 github.com/bitfield/gotestdox v0.2.3/go.mod h1:bq/HemlNNqEvjOzy7brevVhzZD8WTGFDGq59DOIsHqI=
-github.com/bytedance/gopkg v0.1.4 h1:oZnQwnX82KAIWb7033bEwtxvTqXcYMxDBaQxo5JJHWM=
-github.com/bytedance/gopkg v0.1.4/go.mod h1:v1zWfPm21Fb+OsyXN2VAHdL6TBb2L88anLQgdyje6R4=
+github.com/bytedance/gopkg v0.2.0 h1:/AkkCwHzmJxeD2TutArXM8zpXDpMbyK00gs+YOb/9BM=
+github.com/bytedance/gopkg v0.2.0/go.mod h1:v1zWfPm21Fb+OsyXN2VAHdL6TBb2L88anLQgdyje6R4=
 github.com/bytedance/sonic v1.16.0 h1:puri8XAtl1iWvIEPbrzEn1lJ+wFF4ra1GN+lt1Y97go=
 github.com/bytedance/sonic v1.16.0/go.mod h1:nn7CoK5W+LKbl22XGJrXg6SwzaFAcVs89miqzkqDwOU=
 github.com/bytedance/sonic/loader v0.5.3 h1:ziVGAbXQtLoaot/M6YQxntGkekxz6B/DyuJVwnTbMAA=
@@ -162,6 +162,7 @@ github.com/gin-contrib/cors v1.7.13 h1:GJCgMjnoaUnFRdf7nO5ZtZbVgcUPm8kVGCE8jYzFe
 github.com/gin-contrib/cors v1.7.13/go.mod h1:n0+Jvrf+Vu5q/TaFxxkdf56jECapXLuyFoBvkh+++XI=
 github.com/gin-contrib/sse v1.2.1 h1:VAN6YEQlc6DbKmGYzSHZ72JWk5fp4gZaDwie4+bXx7s=
 github.com/gin-contrib/sse v1.2.1/go.mod h1:9ivB3pROCxcwnwHvAoYaHLwNQMGmzCjgriA04TuNIAc=
+github.com/gin-contrib/static v1.1.12 h1:+B4pzAh0eWAScfJKU8lbMqFDuFwupfyVVpXO482dh6k=
 github.com/gin-contrib/static v1.1.12/go.mod h1:nYylfFTJ2sOK/5Jtt7ePq3Id0oP8uE6zEETLScHzKpA=
 github.com/gin-gonic/gin v1.13.0 h1:a8uvyImj3VM1vHlkAuJB8f4/pr9CnhLzMrtb2+k3pM8=
 github.com/gin-gonic/gin v1.13.0/go.mod h1:DijFdufvGXd3nufnURJANBPLspsNSKf0Rsvc0ATWeRQ=

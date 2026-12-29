@@ -10,11 +10,11 @@ require (
 )
 
 require (
-	dario.cat/mergo v1.0.2 // indirect
+	dario.cat/mergo v1.1.0 // indirect
 	git.sr.ht/~jackmordaunt/go-toast v1.1.2 // indirect
 	github.com/Microsoft/go-winio v0.6.4 // indirect
 	github.com/ProtonMail/go-crypto v1.5.2 // indirect
-	github.com/bytedance/gopkg v0.1.4 // indirect
+	github.com/bytedance/gopkg v0.2.0 // indirect
 	github.com/bytedance/sonic v1.16.0 // indirect
 	github.com/bytedance/sonic/loader v0.5.3 // indirect
 	github.com/cloudflare/circl v1.6.5 // indirect
@@ -29,10 +29,10 @@ require (
 	github.com/fsnotify/fsnotify v1.10.1 // indirect
 	github.com/gabriel-vasile/mimetype v1.4.17 // indirect
 	github.com/gen2brain/beeep v0.12.0 // indirect
-	github.com/gin-contrib/cors v1.7.12 // indirect
+	github.com/gin-contrib/cors v1.7.13 // indirect
 	github.com/gin-contrib/sse v1.2.1 // indirect
-	github.com/gin-contrib/static v1.1.11 // indirect
-	github.com/gin-gonic/gin v1.12.0 // indirect
+	github.com/gin-contrib/static v1.1.12 // indirect
+	github.com/gin-gonic/gin v1.13.0 // indirect
 	github.com/go-git/gcfg v1.5.1-0.20230307220236-3a3c6141e376 // indirect
 	github.com/go-git/go-billy/v5 v5.9.2 // indirect
 	github.com/go-git/go-git/v5 v5.19.5 // indirect
