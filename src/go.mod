@@ -11,7 +11,7 @@ require (
 	github.com/codeskyblue/go-sh v0.0.0-20250509230738-c29da582b0f5
 	github.com/fsnotify/fsnotify v1.10.1
 	github.com/gen2brain/beeep v0.12.0
-	github.com/gin-contrib/cors v1.7.12
+	github.com/gin-contrib/cors v1.7.13
 	github.com/gin-contrib/static v1.1.12
 	github.com/gin-gonic/gin v1.13.0
 	github.com/go-git/go-billy/v5 v5.9.2
